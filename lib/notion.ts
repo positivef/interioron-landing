@@ -50,7 +50,7 @@ export async function addUserToNotion(formData: {
   }
 
   if (formData.budget) {
-    properties['예상 예산'] = {
+    properties['예산'] = {
       select: {
         name: formData.budget === 'under1000' ? '1,000만 미만' :
               formData.budget === '1000-2000' ? '1,000~2,000만' : '2,000만 이상'
@@ -59,7 +59,7 @@ export async function addUserToNotion(formData: {
   }
 
   if (formData.family) {
-    properties['가족 구성'] = {
+    properties['우리집 가족 구성'] = {
       select: {
         name: formData.family === 'single' ? '1인가구' :
               formData.family === 'couple' ? '부부' : '자녀 동반'
@@ -68,7 +68,7 @@ export async function addUserToNotion(formData: {
   }
 
   if (formData.priority) {
-    properties['중요 요소'] = {
+    properties['가장 중요하게 생각하는 항목'] = {
       select: {
         name: formData.priority === 'style' ? '스타일' :
               formData.priority === 'insulation' ? '단열' :
@@ -78,7 +78,7 @@ export async function addUserToNotion(formData: {
   }
 
   if (formData.experience) {
-    properties['인테리어 경험'] = {
+    properties['인테리어 경력 여부'] = {
       select: {
         name: formData.experience === 'first' ? '처음이에요' : '예전에 해봤어요'
       }
